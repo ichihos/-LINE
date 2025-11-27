@@ -1,0 +1,5 @@
+Flask==3.0.0
+line-bot-sdk==3.5.0
+google-cloud-aiplatform==1.70.0
+Pillow==10.1.0
+requests==2.31.0
